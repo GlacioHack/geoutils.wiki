@@ -5,7 +5,7 @@ List of things to keep consistent that we cannot keep track of with linters or t
 We are not counting bytes from lines of code anymore nowadays, variable naming and description should be as intuitive and clear as possible while maintaining conciseness :wink:.
 
 - **Argument or variable naming:** Use short name if clear like "crop_geom" or "ref", otherwise full name, such as "raster", "bounds", or "points",
-- **Docstring of method/attribute:** Start with a one-sentence summary of the function/attribute. If necessary (and not duplicate with the parameter descriptions), start a new paragraph below the one-sentence summary describing specifics. For instance: "Crop the raster to a given extent. // // Match-reference: a reference...",
+- **Docstring of method/attribute:** Start with a one-sentence summary of the function/attribute. Then start a new paragraph below the one-sentence summary describing specifics, only if necessary and without duplicating information already in the parameter descriptions. For instance: "Crop the raster to a given extent. // // Match-reference: a reference...",
 - **Parameter description**: Start with a very short one-sentence description, for example "crop_geom: Geometry to crop raster to.", follow-up with important details. Ignore types already declared by typing. However, specifying default is good if important to the function, even if it also appears in the function definition.
 - **References**: Always add the reference to a related scientific paper if used, or to the function of another package if central to the calculation (and for looking up kwargs).
 
