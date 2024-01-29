@@ -5,7 +5,7 @@ The aim of this wiki is to help maintainers and contributors plan and archive no
 **Development plan**
 
 - Our [Roadmap to v1.0](https://github.com/GlacioHack/geoutils/wiki/Roadmap-to-v1.0),
-- Our Notes on a consistent package.
+- Our [Notes on a consistent package](https://github.com/GlacioHack/geoutils/wiki/Notes-on-a-consistent-package).
 
 **Contributing**
 
