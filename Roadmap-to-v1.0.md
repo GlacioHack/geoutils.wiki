@@ -15,6 +15,7 @@ Only changes left to-do:
 
 * Xarray accessor, see https://github.com/GlacioHack/geoutils/issues/383,
 * Easy point/raster interface, see https://github.com/GlacioHack/geoutils/issues/395 + add a `Point` convenience class?
+* Zonal and binned statistics,
 * Filters moved from xDEM, mentioned in https://github.com/GlacioHack/geoutils/issues/361,
 * (Optional, could be `v1.X`) Spatial statistics moved from xDEM, see https://github.com/GlacioHack/xdem/issues/378,
 * (Optional also) 2D coregistration wrappers, see GeoWombat wrappers for instance.
