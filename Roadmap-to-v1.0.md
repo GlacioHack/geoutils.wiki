@@ -1,7 +1,7 @@
 We are getting close to a stable version of the package! Here is a **roadmap towards a `v1.0`**:
 
 
-**A `v0.1` very soon:**
+**A `v0.1` very soon (Update: released mid-February 2024!):**
 
 Current feature and issues state (29.01.2024) after the January 2024 hackathon.
 
