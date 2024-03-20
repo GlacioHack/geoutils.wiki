@@ -14,7 +14,7 @@ Only changes left to-do:
 **Move to `v0.2`, `v0.3`, etc with each of the following new features:**
 
 * Xarray accessor, see https://github.com/GlacioHack/geoutils/issues/383,
-* Easy point/raster interface, see https://github.com/GlacioHack/geoutils/issues/395 + add a `Point` convenience class?
+* Easy point/raster interface, see https://github.com/GlacioHack/geoutils/issues/395 + add a `PointCloud` convenience class?
 * Zonal and binned statistics,
 * Filters moved from xDEM, mentioned in https://github.com/GlacioHack/geoutils/issues/361,
 * (Optional, could be `v1.X`) Spatial statistics moved from xDEM, see https://github.com/GlacioHack/xdem/issues/378,
